@@ -1,0 +1,8 @@
+{
+  "name": "Mis Plugins",
+  "description": "Plugins personales de CloudStream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/plugins.json"
+  ]
+}

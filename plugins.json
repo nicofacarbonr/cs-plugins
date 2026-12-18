@@ -16,7 +16,8 @@
     "tvTypes": [
       "Movie"
     ],
-    "fileSize": 90306
+    "fileSize": 90306,
+    "fileHash": "sha256-a8f175c391abcfa396d45611e0a905721d600c51c8a080402952fa2e3af343d7"
   },
   {
     "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/LACartoons.cs3",
@@ -36,7 +37,8 @@
       "Cartoon",
       "TvSeries"
     ],
-    "fileSize": 63833
+    "fileSize": 63833,
+    "fileHash": "sha256-f95746c875b24dfc428196c31f31e90b3424b4ff8bc41cffbb92bda2731b7512"
   },
   {
     "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/SeriesLan.cs3",
@@ -56,7 +58,8 @@
       "TvSeries",
       "Cartoon"
     ],
-    "fileSize": 34225
+    "fileSize": 34225,
+    "fileHash": "sha256-1031b36a9fc61750c171501b058035c176d8420c15d5cbd19eda7cc0ba91d622"
   },
   {
     "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/PelisPedia.cs3",
@@ -78,7 +81,8 @@
       "Anime",
       "Others"
     ],
-    "fileSize": 37944
+    "fileSize": 37944,
+    "fileHash": "sha256-7a869974ea3fbbf58a71e663e2fd13c84f03742e7df8f935d9860a05a41a7ec4"
   },
   {
     "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/Danimados.cs3",
@@ -98,6 +102,7 @@
       "Cartoon",
       "TvSeries"
     ],
-    "fileSize": 33665
+    "fileSize": 33665,
+    "fileHash": "sha256-6718a0e8615955f241dc3ebb92295884df0f945bd2ae36fa969c273a3bac99b3"
   }
 ]

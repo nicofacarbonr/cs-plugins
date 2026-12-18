@@ -1,0 +1,103 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/Flixlatam.cs3",
+    "status": 1,
+    "version": 9,
+    "apiVersion": 1,
+    "name": "Flixlatam",
+    "internalName": "Flixlatam",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Mira tus Series, Películas y Animes en Latino Online!",
+    "repositoryUrl": "https://github.com/nicofacarbonr/cs-plugins",
+    "language": "mx",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://flixlatam.com&size=128",
+    "tvTypes": [
+      "Movie"
+    ],
+    "fileSize": 81602
+  },
+  {
+    "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/LACartoons.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "LACartoons",
+    "internalName": "LACartoons",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Series clásicas y caricaturas en Español Latino: Cartoon Network, Nickelodeon, Disney, Fox Kids y más.",
+    "repositoryUrl": "https://github.com/nicofacarbonr/cs-plugins",
+    "language": "mx",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lacartoons.com&size=128",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries"
+    ],
+    "fileSize": 57678
+  },
+  {
+    "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/SeriesLan.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "SeriesLan",
+    "internalName": "SeriesLan",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Series y Anime Online Gratis en HD, con audio Español Latino y subtitulado.",
+    "repositoryUrl": "https://github.com/nicofacarbonr/cs-plugins",
+    "language": "mx",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://serieslan.live&size=128",
+    "tvTypes": [
+      "TvSeries",
+      "Cartoon"
+    ],
+    "fileSize": 31464
+  },
+  {
+    "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/PelisPedia.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "PelisPedia",
+    "internalName": "PelisPedia",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Películas, Series, Animes, Novelas y WWE gratis en Español Latino.",
+    "repositoryUrl": "https://github.com/nicofacarbonr/cs-plugins",
+    "language": "mx",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pelispedia.im&size=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Others"
+    ],
+    "fileSize": 34967
+  },
+  {
+    "url": "https://raw.githubusercontent.com/nicofacarbonr/cs-plugins/main/builds/Danimados.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Danimados",
+    "internalName": "Danimados",
+    "authors": [
+      "ByAyzen"
+    ],
+    "description": "Series animadas y caricaturas online en Español Latino.",
+    "repositoryUrl": "https://github.com/nicofacarbonr/cs-plugins",
+    "language": "mx",
+    "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://danimados.cc&size=128",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries"
+    ],
+    "fileSize": 31679
+  }
+]
